@@ -1,0 +1,67 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">10</td><td class="num">0</td><td class="num">0</td><td class="num attn">6</td><td class="num">106,780</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="3">testrunner.TestRunner</td><td><a href="#m0">runScenario</a></td><td rowspan="3">1760456213456</td><td rowspan="3">21470</td></tr><tr class="failedeven"><td><a href="#m1">runScenario</a></td></tr><tr class="failedeven"><td><a href="#m2">runScenario</a></td></tr><tr class="failedodd"><td rowspan="2">tests.HotelBookingTest</td><td><a href="#m3">testGuestsCountZero</a></td><td rowspan="1">1760456155896</td><td rowspan="1">1037</td></tr><tr class="failedodd"><td><a href="#m4">testInvalidEmailFormat</a></td><td rowspan="1">1760456154710</td><td rowspan="1">1182</td></tr><tr class="failedeven"><td rowspan="1">tests.TicketBookingTest</td><td><a href="#m5">testInvalidDateFormat</a></td><td rowspan="1">1760456173148</td><td rowspan="1">6493</td></tr><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="5">testrunner.TestRunner</td><td><a href="#m6">runScenario</a></td><td rowspan="5">1760456237768</td><td rowspan="5">1126</td></tr><tr class="passedeven"><td><a href="#m7">runScenario</a></td></tr><tr class="passedeven"><td><a href="#m8">runScenario</a></td></tr><tr class="passedeven"><td><a href="#m9">runScenario</a></td></tr><tr class="passedeven"><td><a href="#m10">runScenario</a></td></tr><tr class="passedodd"><td rowspan="2">tests.HotelBookingTest</td><td><a href="#m11">testFullNameMandatory</a></td><td rowspan="1">1760456153405</td><td rowspan="1">1294</td></tr><tr class="passedodd"><td><a href="#m12">testSuccessfulBooking</a></td><td rowspan="1">1760456156943</td><td rowspan="1">1333</td></tr><tr class="passedeven"><td rowspan="3">tests.TicketBookingTest</td><td><a href="#m13">testAllFieldsEmptyShowsAllErrors</a></td><td rowspan="1">1760456168217</td><td rowspan="1">122</td></tr><tr class="passedeven"><td><a href="#m14">testFillAllMandatoryAndOptionalFields</a></td><td rowspan="1">1760456184326</td><td rowspan="1">946</td></tr><tr class="passedeven"><td><a href="#m15">testNameFieldIsMandatory</a></td><td rowspan="1">1760456163682</td><td rowspan="1">1410</td></tr></tbody>
+</table>
+<h2>Test</h2><h3 id="m0">testrunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;Validate Guests Count must be at least 1&quot;</td><td>&quot;Hotel Booking Form Validation&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">java.lang.AssertionError: Error expected but not displayed!
+	at stepdefinitions.HotelBookingSteps.i_should_see_error_message(HotelBookingSteps.java:92)
+	at ✽.I should see error message displayed(file:///C:/Users/parth/OneDrive/Desktop/ParthSatishDangare_TTP1QESA2525_EmpId_2417489%20-%20Copy/src/test/resources/features/hotelBooking.feature:19)
+... Removed 1 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">testrunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;TB-02-TC06 Date Field Rejects Invalid Format&quot;</td><td>&quot;Ticket Booking Validation&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">java.lang.AssertionError: Expected date error was not displayed! expected [true] but found [false]
+	at stepdefinitions.TicketBookingSteps.shouldSeeDateFieldError(TicketBookingSteps.java:99)
+	at ✽.I should see date field error(file:///C:/Users/parth/OneDrive/Desktop/ParthSatishDangare_TTP1QESA2525_EmpId_2417489%20-%20Copy/src/test/resources/features/ticketBooking.feature:19)
+... Removed 3 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">testrunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;TB-06-TC13 Fill all mandatory and optional fields with valid data&quot;</td><td>&quot;Ticket Booking Validation&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.77)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7151650d648565fc0a4117c3a240c3e9, get {url=https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.77, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\parth\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59865}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59865/devtoo..., se:cdpVersion: 141.0.7390.77, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7151650d648565fc0a4117c3a240c3e9
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
+	at stepdefinitions.TicketBookingSteps.openTicketBookingPage(TicketBookingSteps.java:20)
+	at ✽.I open ticket booking page(file:///C:/Users/parth/OneDrive/Desktop/ParthSatishDangare_TTP1QESA2525_EmpId_2417489%20-%20Copy/src/test/resources/features/ticketBooking.feature:22)
+... Removed 3 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">tests.HotelBookingTest#testGuestsCountZero</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at tests.HotelBookingTest.testGuestsCountZero(HotelBookingTest.java:64)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">tests.HotelBookingTest#testInvalidEmailFormat</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at tests.HotelBookingTest.testInvalidEmailFormat(HotelBookingTest.java:49)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">tests.TicketBookingTest#testInvalidDateFormat</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Expected error message not displayed for invalid date! expected [true] but found [false]
+	at tests.TicketBookingTest.testInvalidDateFormat(TicketBookingTest.java:73)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">testrunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;TB-01-TC03 Validate Phone Number&quot;</td><td>&quot;Ticket Booking Validation&quot;</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">testrunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;Validate Full Name is Mandatory&quot;</td><td>&quot;Hotel Booking Form Validation&quot;</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">testrunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;Validate Successful Hotel Booking&quot;</td><td>&quot;Hotel Booking Form Validation&quot;</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">testrunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;TB-01-TC01 Validate Name Field is Mandatory&quot;</td><td>&quot;Ticket Booking Validation&quot;</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">testrunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;Validate Email Format&quot;</td><td>&quot;Hotel Booking Form Validation&quot;</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">tests.HotelBookingTest#testFullNameMandatory</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">tests.HotelBookingTest#testSuccessfulBooking</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">tests.TicketBookingTest#testAllFieldsEmptyShowsAllErrors</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">tests.TicketBookingTest#testFillAllMandatoryAndOptionalFields</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">tests.TicketBookingTest#testNameFieldIsMandatory</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>

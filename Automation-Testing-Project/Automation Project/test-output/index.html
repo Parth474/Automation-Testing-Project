@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 6 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Suite" class="navigator-link">
+              <span class="suite-name border-failed">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
+                    <span>C:\Users\parth\OneDrive\Desktop\ParthSatishDangare_TTP1QESA2525_EmpId_2417489 - Copy\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">16 methods, 6 failed,   10 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testrunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate Guests Count must be at least 1&quot;, &quot;Hotel Booking Form Validation&quot;)">runScenario("Validate Guests Count must be at least 1", "Hotel Booking Form Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testrunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TB-02-TC06 Date Field Rejects Invalid Format&quot;, &quot;Ticket Booking Validation&quot;)">runScenario("TB-02-TC06 Date Field Rejects Invalid Format", "Ticket Booking Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testrunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TB-06-TC13 Fill all mandatory and optional fields with valid data&quot;, &quot;Ticket Booking Validation&quot;)">runScenario("TB-06-TC13 Fill all mandatory and optional fields with valid data", "Ticket Booking Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.HotelBookingTest" class="method navigator-link" hash-for-method="testGuestsCountZero">testGuestsCountZero</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.TicketBookingTest" class="method navigator-link" hash-for-method="testInvalidDateFormat">testInvalidDateFormat</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.HotelBookingTest" class="method navigator-link" hash-for-method="testInvalidEmailFormat">testInvalidEmailFormat</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testrunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TB-01-TC03 Validate Phone Number&quot;, &quot;Ticket Booking Validation&quot;)">runScenario("TB-01-TC03 Validate Phone Number", "Ticket Booking Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testrunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate Full Name is Mandatory&quot;, &quot;Hotel Booking Form Validation&quot;)">runScenario("Validate Full Name is Mandatory", "Hotel Booking Form Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testrunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate Successful Hotel Booking&quot;, &quot;Hotel Booking Form Validation&quot;)">runScenario("Validate Successful Hotel Booking", "Hotel Booking Form Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testrunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TB-01-TC01 Validate Name Field is Mandatory&quot;, &quot;Ticket Booking Validation&quot;)">runScenario("TB-01-TC01 Validate Name Field is Mandatory", "Ticket Booking Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testrunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Validate Email Format&quot;, &quot;Hotel Booking Form Validation&quot;)">runScenario("Validate Email Format", "Hotel Booking Form Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.TicketBookingTest" class="method navigator-link" hash-for-method="testAllFieldsEmptyShowsAllErrors">testAllFieldsEmptyShowsAllErrors</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.TicketBookingTest" class="method navigator-link" hash-for-method="testFillAllMandatoryAndOptionalFields">testFillAllMandatoryAndOptionalFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.HotelBookingTest" class="method navigator-link" hash-for-method="testFullNameMandatory">testFullNameMandatory</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.TicketBookingTest" class="method navigator-link" hash-for-method="testNameFieldIsMandatory">testNameFieldIsMandatory</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.HotelBookingTest" class="method navigator-link" hash-for-method="testSuccessfulBooking">testSuccessfulBooking</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.HotelBookingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testGuestsCountZero">
+                  </a> <!-- testGuestsCountZero -->
+                  <span class="method-name">testGuestsCountZero</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at tests.HotelBookingTest.testGuestsCountZero(HotelBookingTest.java:64)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testInvalidEmailFormat">
+                  </a> <!-- testInvalidEmailFormat -->
+                  <span class="method-name">testInvalidEmailFormat</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at tests.HotelBookingTest.testInvalidEmailFormat(HotelBookingTest.java:49)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">testrunner.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate Guests Count must be at least 1&quot;, &quot;Hotel Booking Form Validation&quot;)">
+                  </a> <!-- runScenario("Validate Guests Count must be at least 1", "Hotel Booking Form Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate Guests Count must be at least 1","Hotel Booking Form Validation")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Error expected but not displayed!
+	at stepdefinitions.HotelBookingSteps.i_should_see_error_message(HotelBookingSteps.java:92)
+	at ✽.I should see error message displayed(file:///C:/Users/parth/OneDrive/Desktop/ParthSatishDangare_TTP1QESA2525_EmpId_2417489%20-%20Copy/src/test/resources/features/hotelBooking.feature:19)
+... Removed 1 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TB-02-TC06 Date Field Rejects Invalid Format&quot;, &quot;Ticket Booking Validation&quot;)">
+                  </a> <!-- runScenario("TB-02-TC06 Date Field Rejects Invalid Format", "Ticket Booking Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TB-02-TC06 Date Field Rejects Invalid Format","Ticket Booking Validation")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected date error was not displayed! expected [true] but found [false]
+	at stepdefinitions.TicketBookingSteps.shouldSeeDateFieldError(TicketBookingSteps.java:99)
+	at ✽.I should see date field error(file:///C:/Users/parth/OneDrive/Desktop/ParthSatishDangare_TTP1QESA2525_EmpId_2417489%20-%20Copy/src/test/resources/features/ticketBooking.feature:19)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TB-06-TC13 Fill all mandatory and optional fields with valid data&quot;, &quot;Ticket Booking Validation&quot;)">
+                  </a> <!-- runScenario("TB-06-TC13 Fill all mandatory and optional fields with valid data", "Ticket Booking Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TB-06-TC13 Fill all mandatory and optional fields with valid data","Ticket Booking Validation")</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.77)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7151650d648565fc0a4117c3a240c3e9, get {url=https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.77, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\parth\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59865}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59865/devtoo..., se:cdpVersion: 141.0.7390.77, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7151650d648565fc0a4117c3a240c3e9
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
+	at stepdefinitions.TicketBookingSteps.openTicketBookingPage(TicketBookingSteps.java:20)
+	at ✽.I open ticket booking page(file:///C:/Users/parth/OneDrive/Desktop/ParthSatishDangare_TTP1QESA2525_EmpId_2417489%20-%20Copy/src/test/resources/features/ticketBooking.feature:22)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.TicketBookingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testInvalidDateFormat">
+                  </a> <!-- testInvalidDateFormat -->
+                  <span class="method-name">testInvalidDateFormat</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected error message not displayed for invalid date! expected [true] but found [false]
+	at tests.TicketBookingTest.testInvalidDateFormat(TicketBookingTest.java:73)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.HotelBookingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFullNameMandatory">
+                  </a> <!-- testFullNameMandatory -->
+                  <span class="method-name">testFullNameMandatory</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSuccessfulBooking">
+                  </a> <!-- testSuccessfulBooking -->
+                  <span class="method-name">testSuccessfulBooking</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testrunner.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TB-01-TC03 Validate Phone Number&quot;, &quot;Ticket Booking Validation&quot;)">
+                  </a> <!-- runScenario("TB-01-TC03 Validate Phone Number", "Ticket Booking Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TB-01-TC03 Validate Phone Number","Ticket Booking Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate Full Name is Mandatory&quot;, &quot;Hotel Booking Form Validation&quot;)">
+                  </a> <!-- runScenario("Validate Full Name is Mandatory", "Hotel Booking Form Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate Full Name is Mandatory","Hotel Booking Form Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate Successful Hotel Booking&quot;, &quot;Hotel Booking Form Validation&quot;)">
+                  </a> <!-- runScenario("Validate Successful Hotel Booking", "Hotel Booking Form Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate Successful Hotel Booking","Hotel Booking Form Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TB-01-TC01 Validate Name Field is Mandatory&quot;, &quot;Ticket Booking Validation&quot;)">
+                  </a> <!-- runScenario("TB-01-TC01 Validate Name Field is Mandatory", "Ticket Booking Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TB-01-TC01 Validate Name Field is Mandatory","Ticket Booking Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate Email Format&quot;, &quot;Hotel Booking Form Validation&quot;)">
+                  </a> <!-- runScenario("Validate Email Format", "Hotel Booking Form Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate Email Format","Hotel Booking Form Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.TicketBookingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAllFieldsEmptyShowsAllErrors">
+                  </a> <!-- testAllFieldsEmptyShowsAllErrors -->
+                  <span class="method-name">testAllFieldsEmptyShowsAllErrors</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFillAllMandatoryAndOptionalFields">
+                  </a> <!-- testFillAllMandatoryAndOptionalFields -->
+                  <span class="method-name">testFillAllMandatoryAndOptionalFields</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testNameFieldIsMandatory">
+                  </a> <!-- testNameFieldIsMandatory -->
+                  <span class="method-name">testNameFieldIsMandatory</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\parth\OneDrive\Desktop\ParthSatishDangare_TTP1QESA2525_EmpId_2417489 - Copy\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.HotelBookingTest&quot;/&gt;
+      &lt;class name=&quot;tests.TicketBookingTest&quot;/&gt;
+      &lt;class name=&quot;testrunner.TestRunner&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (3 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(16);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'testrunner.TestRunner')
+data.setCell(0, 3, 21470);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'testrunner.TestRunner')
+data.setCell(1, 3, 13007);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'testrunner.TestRunner')
+data.setCell(2, 3, 11763);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'testrunner.TestRunner')
+data.setCell(3, 3, 9453);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testInvalidDateFormat')
+data.setCell(4, 2, 'tests.TicketBookingTest')
+data.setCell(4, 3, 6493);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'runScenario')
+data.setCell(5, 2, 'testrunner.TestRunner')
+data.setCell(5, 3, 1503);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testNameFieldIsMandatory')
+data.setCell(6, 2, 'tests.TicketBookingTest')
+data.setCell(6, 3, 1410);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testSuccessfulBooking')
+data.setCell(7, 2, 'tests.HotelBookingTest')
+data.setCell(7, 3, 1333);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'runScenario')
+data.setCell(8, 2, 'testrunner.TestRunner')
+data.setCell(8, 3, 1321);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testFullNameMandatory')
+data.setCell(9, 2, 'tests.HotelBookingTest')
+data.setCell(9, 3, 1294);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testInvalidEmailFormat')
+data.setCell(10, 2, 'tests.HotelBookingTest')
+data.setCell(10, 3, 1182);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'runScenario')
+data.setCell(11, 2, 'testrunner.TestRunner')
+data.setCell(11, 3, 1126);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testGuestsCountZero')
+data.setCell(12, 2, 'tests.HotelBookingTest')
+data.setCell(12, 3, 1037);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'testFillAllMandatoryAndOptionalFields')
+data.setCell(13, 2, 'tests.TicketBookingTest')
+data.setCell(13, 3, 946);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'testAllFieldsEmptyShowsAllErrors')
+data.setCell(14, 2, 'tests.TicketBookingTest')
+data.setCell(14, 3, 122);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'runScenario')
+data.setCell(15, 2, 'testrunner.TestRunner')
+data.setCell(15, 3, 51);
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.HotelBookingTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">testFullNameMandatory</span>
+                <span class="method-start">11377 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testInvalidEmailFormat</span>
+                <span class="method-start">12682 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testGuestsCountZero</span>
+                <span class="method-start">13868 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testSuccessfulBooking</span>
+                <span class="method-start">14915 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">16254 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TicketBookingTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">16550 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testNameFieldIsMandatory</span>
+                <span class="method-start">21654 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">23067 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">23368 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAllFieldsEmptyShowsAllErrors</span>
+                <span class="method-start">26189 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">26315 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">26537 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testInvalidDateFormat</span>
+                <span class="method-start">31120 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">37630 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">37888 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testFillAllMandatoryAndOptionalFields</span>
+                <span class="method-start">42298 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">43249 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testrunner.TestRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@4756e5cc)</span>
+                <span class="method-start">43453 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate Full Name is Mandatory", "Hotel Booking Form Validation")</span>
+                <span class="method-start">46650 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate Email Format", "Hotel Booking Form Validation")</span>
+                <span class="method-start">59664 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Validate Guests Count must be at least 1", "Hotel Booking Form Validation")</span>
+                <span class="method-start">71428 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate Successful Hotel Booking", "Hotel Booking Form Validation")</span>
+                <span class="method-start">92907 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TB-01-TC01 Validate Name Field is Mandatory", "Ticket Booking Validation")</span>
+                <span class="method-start">94412 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TB-01-TC03 Validate Phone Number", "Ticket Booking Validation")</span>
+                <span class="method-start">95740 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TB-02-TC06 Date Field Rejects Invalid Format", "Ticket Booking Validation")</span>
+                <span class="method-start">96868 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TB-06-TC13 Fill all mandatory and optional fields with valid data", "Ticket Booking Validation")</span>
+                <span class="method-start">106327 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">106385 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

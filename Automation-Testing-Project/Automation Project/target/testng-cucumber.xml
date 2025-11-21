@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testng-results failed="3" passed="5" skipped="0" total="8">
+    <suite duration-ms="62209" name="io.cucumber.core.plugin.TestNGFormatter">
+        <test duration-ms="62209" name="io.cucumber.core.plugin.TestNGFormatter">
+            <class name="Hotel Booking Form Validation">
+                <test-method duration-ms="12800" finished-at="2025-10-14T15:36:41.678031800Z" name="Validate Full Name is Mandatory" started-at="2025-10-14T15:36:28.855801500Z" status="PASS"/>
+                <test-method duration-ms="11742" finished-at="2025-10-14T15:36:53.454556500Z" name="Validate Email Format" started-at="2025-10-14T15:36:41.705566700Z" status="PASS"/>
+                <test-method duration-ms="21449" finished-at="2025-10-14T15:37:14.926637200Z" name="Validate Guests Count must be at least 1" started-at="2025-10-14T15:36:53.471284300Z" status="FAIL">
+                    <exception class="java.lang.AssertionError">
+                        <message><![CDATA[Given I open hotel booking page.............................................passed
+When I enter guests count as zero...........................................passed
+And I submit the hotel booking form.........................................passed
+Then I should see error message displayed...................................failed
+]]></message>
+                        <full-stacktrace><![CDATA[java.lang.AssertionError: Error expected but not displayed!
+	at org.testng.Assert.fail(Assert.java:110)
+	at stepdefinitions.HotelBookingSteps.i_should_see_error_message(HotelBookingSteps.java:92)
+	at ✽.I should see error message displayed(file:///C:/Users/parth/OneDrive/Desktop/ParthSatishDangare_TTP1QESA2525_EmpId_2417489%20-%20Copy/src/test/resources/features/hotelBooking.feature:19)
+]]></full-stacktrace>
+                    </exception>
+                </test-method>
+                <test-method duration-ms="1479" finished-at="2025-10-14T15:37:16.438138Z" name="Validate Successful Hotel Booking" started-at="2025-10-14T15:37:14.955782900Z" status="PASS"/>
+            </class>
+            <class name="Ticket Booking Validation">
+                <test-method duration-ms="1300" finished-at="2025-10-14T15:37:17.761432900Z" name="TB-01-TC01 Validate Name Field is Mandatory" started-at="2025-10-14T15:37:16.457862700Z" status="PASS"/>
+                <test-method duration-ms="1111" finished-at="2025-10-14T15:37:18.894094200Z" name="TB-01-TC03 Validate Phone Number" started-at="2025-10-14T15:37:17.778762100Z" status="PASS"/>
+                <test-method duration-ms="9440" finished-at="2025-10-14T15:37:28.349344200Z" name="TB-02-TC06 Date Field Rejects Invalid Format" started-at="2025-10-14T15:37:18.905675800Z" status="FAIL">
+                    <exception class="java.lang.AssertionError">
+                        <message><![CDATA[Given I open ticket booking page............................................passed
+When I enter invalid date format............................................passed
+And I submit the ticket booking form........................................passed
+Then I should see date field error..........................................failed
+]]></message>
+                        <full-stacktrace><![CDATA[java.lang.AssertionError: Expected date error was not displayed! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at stepdefinitions.TicketBookingSteps.shouldSeeDateFieldError(TicketBookingSteps.java:99)
+	at ✽.I should see date field error(file:///C:/Users/parth/OneDrive/Desktop/ParthSatishDangare_TTP1QESA2525_EmpId_2417489%20-%20Copy/src/test/resources/features/ticketBooking.feature:19)
+]]></full-stacktrace>
+                    </exception>
+                </test-method>
+                <test-method duration-ms="40" finished-at="2025-10-14T15:37:28.406013700Z" name="TB-06-TC13 Fill all mandatory and optional fields with valid data" started-at="2025-10-14T15:37:28.361412100Z" status="FAIL">
+                    <exception class="org.openqa.selenium.NoSuchWindowException">
+                        <message><![CDATA[Given I open ticket booking page............................................failed
+When I fill all mandatory and optional fields with valid data...............skipped
+And I submit the ticket booking form........................................skipped
+Then I should see booking confirmation......................................skipped
+]]></message>
+                        <full-stacktrace><![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.77)
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7151650d648565fc0a4117c3a240c3e9, get {url=https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.77, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\parth\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59865}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59865/devtoo..., se:cdpVersion: 141.0.7390.77, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7151650d648565fc0a4117c3a240c3e9
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
+	at stepdefinitions.TicketBookingSteps.openTicketBookingPage(TicketBookingSteps.java:20)
+	at ✽.I open ticket booking page(file:///C:/Users/parth/OneDrive/Desktop/ParthSatishDangare_TTP1QESA2525_EmpId_2417489%20-%20Copy/src/test/resources/features/ticketBooking.feature:22)
+]]></full-stacktrace>
+                    </exception>
+                </test-method>
+            </class>
+        </test>
+    </suite>
+</testng-results>

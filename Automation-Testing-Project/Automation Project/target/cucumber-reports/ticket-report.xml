@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="36.11" tests="4" skipped="0" failures="1" errors="0">
+<testcase classname="Ticket Booking Form Validation" name="TB-01-TC01 Validate Name Field is Mandatory" time="5.184">
+<system-out><![CDATA[
+Given I open ticket booking page............................................passed
+When I leave name blank and fill other fields...............................passed
+And I submit the ticket booking form........................................passed
+Then I should see the ticket booking error message..........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Ticket Booking Form Validation" name="TB-01-TC03 Verify form shows all errors when nothing is filled" time="0.368">
+<system-out><![CDATA[
+Given I open ticket booking page............................................passed
+When I leave all ticket booking fields empty................................passed
+And I submit the ticket booking form........................................passed
+Then all mandatory field errors should be displayed.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Ticket Booking Form Validation" name="TB-02-TC06 Date Field Rejects Invalid Format" time="24.734">
+<failure type="java.lang.AssertionError" message="Expected error message or alert was not displayed!">
+<![CDATA[java.lang.AssertionError: Expected error message or alert was not displayed!
+	at stepdefinitions.TicketBookingSteps.verifyAnyErrorMessageDisplayed(TicketBookingSteps.java:160)
+	at ✽.I should see the ticket booking error message(file:///C:/Users/parth/OneDrive/Desktop/Copy/ParthSatishDangare_TTP1QESA2525_EmpId_2417489/src/test/resources/features/ticketBooking.feature:72)
+]]>
+</failure>
+<system-out><![CDATA[
+Given I open ticket booking page............................................passed
+When I enter invalid date format............................................passed
+And I submit the ticket booking form........................................passed
+Then I should see the ticket booking error message..........................failed
+]]></system-out>
+</testcase>
+<testcase classname="Ticket Booking Form Validation" name="TB-06-TC13 Fill all mandatory and optional fields with valid data" time="1.279">
+<system-out><![CDATA[
+Given I open ticket booking page............................................passed
+When I fill all mandatory and optional fields with valid data...............passed
+And I submit the ticket booking form........................................passed
+Then I should see booking confirmation......................................passed
+]]></system-out>
+</testcase>
+</testsuite>

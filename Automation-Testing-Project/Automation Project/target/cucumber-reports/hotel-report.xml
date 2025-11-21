@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="16.572" tests="8" skipped="0" failures="4" errors="0">
+<testcase classname="Hotel Booking Form Validation - Data Driven" name="HB-01-TC01 Validate Full name is mandatory" time="4.489">
+<system-out><![CDATA[
+Given I open hotel booking page for test case "HB-01-TC01"..................passed
+When I enter booking details from Excel.....................................passed
+And I submit the hotel booking form.........................................passed
+Then I verify the result from Excel.........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Hotel Booking Form Validation - Data Driven" name="HB-01-TC02 Validate email format" time="1.098">
+<failure type="java.lang.AssertionError" message="Invalid ExpectedResult in Excel: please enter your email.">
+<![CDATA[java.lang.AssertionError: Invalid ExpectedResult in Excel: please enter your email.
+	at org.junit.Assert.fail(Assert.java:89)
+	at stepdefinitions.HotelBookingSteps.verify_result_from_excel(HotelBookingSteps.java:87)
+	at ✽.I verify the result from Excel(file:///C:/Users/parth/OneDrive/Desktop/JayeshUpdatedCaseStudy/MyCaseStudyAutomation/src/test/resources/features/hotelBooking.feature:13)
+]]>
+</failure>
+<system-out><![CDATA[
+Given I open hotel booking page for test case "HB-01-TC02"..................passed
+When I enter booking details from Excel.....................................passed
+And I submit the hotel booking form.........................................passed
+Then I verify the result from Excel.........................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Hotel Booking Form Validation - Data Driven" name="HB-01-TC03 Validate phone number must be 10 digits" time="1.076">
+<failure type="java.lang.AssertionError" message="Invalid ExpectedResult in Excel: please enter your phone number.">
+<![CDATA[java.lang.AssertionError: Invalid ExpectedResult in Excel: please enter your phone number.
+	at org.junit.Assert.fail(Assert.java:89)
+	at stepdefinitions.HotelBookingSteps.verify_result_from_excel(HotelBookingSteps.java:87)
+	at ✽.I verify the result from Excel(file:///C:/Users/parth/OneDrive/Desktop/JayeshUpdatedCaseStudy/MyCaseStudyAutomation/src/test/resources/features/hotelBooking.feature:19)
+]]>
+</failure>
+<system-out><![CDATA[
+Given I open hotel booking page for test case "HB-01-TC03"..................passed
+When I enter booking details from Excel.....................................passed
+And I submit the hotel booking form.........................................passed
+Then I verify the result from Excel.........................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Hotel Booking Form Validation - Data Driven" name="HB-02-TC04 Validate Guest Count must be at least 1" time="1.016">
+<failure type="java.lang.AssertionError" message="Invalid ExpectedResult in Excel: please enter number of guest.">
+<![CDATA[java.lang.AssertionError: Invalid ExpectedResult in Excel: please enter number of guest.
+	at org.junit.Assert.fail(Assert.java:89)
+	at stepdefinitions.HotelBookingSteps.verify_result_from_excel(HotelBookingSteps.java:87)
+	at ✽.I verify the result from Excel(file:///C:/Users/parth/OneDrive/Desktop/JayeshUpdatedCaseStudy/MyCaseStudyAutomation/src/test/resources/features/hotelBooking.feature:25)
+]]>
+</failure>
+<system-out><![CDATA[
+Given I open hotel booking page for test case "HB-02-TC04"..................passed
+When I enter booking details from Excel.....................................passed
+And I submit the hotel booking form.........................................passed
+Then I verify the result from Excel.........................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Hotel Booking Form Validation - Data Driven" name="HB-02-TC05 Validate Check-In Date Format" time="1.089">
+<failure type="java.lang.AssertionError" message="Invalid ExpectedResult in Excel: please enter valid checkin date.">
+<![CDATA[java.lang.AssertionError: Invalid ExpectedResult in Excel: please enter valid checkin date.
+	at org.junit.Assert.fail(Assert.java:89)
+	at stepdefinitions.HotelBookingSteps.verify_result_from_excel(HotelBookingSteps.java:87)
+	at ✽.I verify the result from Excel(file:///C:/Users/parth/OneDrive/Desktop/JayeshUpdatedCaseStudy/MyCaseStudyAutomation/src/test/resources/features/hotelBooking.feature:31)
+]]>
+</failure>
+<system-out><![CDATA[
+Given I open hotel booking page for test case "HB-02-TC05"..................passed
+When I enter booking details from Excel.....................................passed
+And I submit the hotel booking form.........................................passed
+Then I verify the result from Excel.........................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Hotel Booking Form Validation - Data Driven" name="HB-03-TC05 Validate successful hotel booking" time="1.448">
+<system-out><![CDATA[
+Given I open hotel booking page for test case "HB-03-TC05"..................passed
+When I enter booking details from Excel.....................................passed
+And I submit the hotel booking form.........................................passed
+Then I verify the result from Excel.........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Hotel Booking Form Validation - Data Driven" name="HB-02-TC07 Validate Check-Out accepts valid date" time="1.024">
+<system-out><![CDATA[
+Given I open hotel booking page for test case "HB-02-TC07"..................passed
+When I enter booking details from Excel.....................................passed
+And I submit the hotel booking form.........................................passed
+Then I verify the result from Excel.........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Hotel Booking Form Validation - Data Driven" name="HB-03-TC09 Validate Message field accepts 250 characters" time="1.442">
+<system-out><![CDATA[
+Given I open hotel booking page for test case "HB-03-TC09"..................passed
+When I enter booking details from Excel.....................................passed
+And I submit the hotel booking form.........................................passed
+Then I verify the result from Excel.........................................passed
+]]></system-out>
+</testcase>
+</testsuite>
